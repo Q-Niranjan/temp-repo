@@ -1,0 +1,44 @@
+{
+  "name": "@agent-sdk/intake-form-native",
+  "version": "0.1.0",
+  "description": "Thin demo intake-form feature SDK for React Native (depends on base-native + form-native)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "type-check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@agent-sdk/base-native": "*",
+    "@agent-sdk/form-native": "*",
+    "expo-sqlite": "*",
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "devDependencies": {
+    "@agent-sdk/base-native": "file:../../base/native",
+    "@agent-sdk/form-native": "file:../../form/native",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.1",
+    "react-native": "^0.76.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.3",
+    "vitest": "^3.0.0"
+  },
+  "license": "MPL-2.0"
+}

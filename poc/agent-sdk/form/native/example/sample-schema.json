@@ -1,0 +1,77 @@
+{
+  "sections": [
+    {
+      "section-id": "personal",
+      "section-title": "Personal details",
+      "panels": [
+        {
+          "panel-id": "personal-main",
+          "panel-orientation": "vertical",
+          "widgets": [
+            {
+              "widget": "text",
+              "widget-id": "full_name",
+              "widget-label": "Full name",
+              "widget-required": true,
+              "widget-data-path": "person.full_name",
+              "widget-data-placeholder": "Enter full name"
+            },
+            {
+              "widget": "date",
+              "widget-id": "dob",
+              "widget-label": "Date of birth",
+              "widget-data-path": "person.dob",
+              "widget-data-placeholder": "YYYY-MM-DD"
+            },
+            {
+              "widget": "boolean",
+              "widget-id": "is_member",
+              "widget-label": "Existing member",
+              "widget-data-path": "person.is_member",
+              "widget-data-default": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section-id": "household",
+      "section-title": "Household",
+      "panels": [
+        {
+          "panel-id": "household-main",
+          "widgets": [
+            {
+              "widget": "number",
+              "widget-id": "household_size",
+              "widget-label": "Household size",
+              "widget-data-path": "household.size",
+              "widget-data-validation": { "min": 1 }
+            },
+            {
+              "widget": "select",
+              "widget-id": "region",
+              "widget-label": "Region",
+              "widget-data-path": "household.region",
+              "widget-data-source": {
+                "type": "static",
+                "options": [
+                  { "value": "north", "label": "North" },
+                  { "value": "south", "label": "South" },
+                  { "value": "east", "label": "East" },
+                  { "value": "west", "label": "West" }
+                ]
+              }
+            },
+            {
+              "widget": "geo-hierarchy",
+              "widget-id": "geo",
+              "widget-label": "Geo (unsupported stub)",
+              "widget-data-path": "household.geo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
