@@ -1,0 +1,409 @@
+[
+    {
+        "tab_section_id": "farmer_farm_input_tab__farmer_farm_inputs",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_farm_input_tab",
+        "section_id": "farmer_farm_inputs",
+        "section_order": 10,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_farm_inputs",
+            "section_register_id": "18df8370-3e9a-493f-aa27-fc1b9e05629c",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_farm_inputs",
+            "section_description": "farm_input_details will used for register change request only.",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": true,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "dialog-table",
+                                        "widget-id": "farm_input_table",
+                                        "widget-type": "dialog-table",
+                                        "widget-label": "farm_inputs",
+                                        "widget-readonly": false,
+                                        "widget-data-path": "18df8370-3e9a-493f-aa27-fc1b9e05629c.records",
+                                        "widget-data-columns": [
+                                            {
+                                                "widget": "select",
+                                                "column-key": "fertilizer_use",
+                                                "widget-type": "input",
+                                                "widget-label": "fertilizer_use",
+                                                "widget-readonly": false,
+                                                "widget-required": false,
+                                                "widget-data-path": "fertilizer_use",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "amount_fertilizer_utilized",
+                                                "widget-type": "input",
+                                                "widget-label": "amount_fertilizer_utilized",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "amount_fertilizer_utilized",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 3,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "fertilizer_use",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "pesticide_use",
+                                                "widget-type": "input",
+                                                "widget-label": "pesticide_use",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "pesticide_use",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "amount_pesticide_utilized",
+                                                "widget-type": "input",
+                                                "widget-label": "amount_pesticide_utilized",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "amount_pesticide_utilized",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 3,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "pesticide_use",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "insecticide_use",
+                                                "widget-type": "input",
+                                                "widget-label": "insecticide_use",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "insecticide_use",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "amount_insecticide_utilized",
+                                                "widget-type": "input",
+                                                "widget-label": "amount_insecticide_utilized",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "amount_insecticide_utilized",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 3,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "insecticide_use",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "improved_seed_use",
+                                                "widget-type": "input",
+                                                "widget-label": "improved_seed_use",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "improved_seed_use",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "amount_improved_seed_utilized",
+                                                "widget-type": "input",
+                                                "widget-label": "amount_improved_seed_utilized",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "amount_improved_seed_utilized",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 3,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "improved_seed_use",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "water_sources",
+                                                "widget-type": "input",
+                                                "widget-label": "irrigation_water_source",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "water_sources",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "WATER_SOURCE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "irrigation_type",
+                                                "widget-type": "input",
+                                                "widget-label": "irrigation_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "irrigation_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "IRRIGATION_METHOD"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "access_to_machinery",
+                                                "widget-type": "input",
+                                                "widget-label": "access_to_machinery",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "access_to_machinery",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "machinery_types",
+                                                "widget-type": "input",
+                                                "widget-label": "machinery_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "machinery_types",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "FARM_MACHINERY"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "access_to_finance",
+                                                "widget-type": "input",
+                                                "widget-label": "access_to_finance",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "access_to_finance",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "finance_access_types",
+                                                "widget-type": "input",
+                                                "widget-label": "finance_access_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "finance_access_types",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "FINANCE_ACCESS_TYPE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "livestock_water_sources",
+                                                "widget-type": "input",
+                                                "widget-label": "farm_input_livestock_water_source",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "livestock_water_sources",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "WATER_SOURCE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            }
+                                        ],
+                                        "widget-data-add-label": "add_farm_input",
+                                        "widget-data-operations": {
+                                            "add": true,
+                                            "edit": true,
+                                            "remove": true
+                                        }
+                                    }
+                                ],
+                                "panel-id": "vertical_panel_farm_input",
+                                "panel-column-span": 3,
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "horizontal_panel_farm_input",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_farm_inputs",
+                "section-title": "farmer_farm_inputs",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "TABLE",
+            "register_relation": "DESCENDANT"
+        }
+    }
+]

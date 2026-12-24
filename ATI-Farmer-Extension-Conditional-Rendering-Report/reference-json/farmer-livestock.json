@@ -1,0 +1,233 @@
+[
+    {
+        "tab_section_id": "farmer_livestock_tab__farmer_livestock",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_livestock_tab",
+        "section_id": "farmer_livestock",
+        "section_order": 10,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_livestock",
+            "section_register_id": "4bcb88a3-fc5e-44d2-abc6-e2c68670c5bb",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_livestock",
+            "section_description": "livestock_details for register..it will use to create change requests only.",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": true,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "dialog-table",
+                                        "widget-id": "livestock_table",
+                                        "widget-type": "dialog-table",
+                                        "widget-label": "livestocks",
+                                        "widget-readonly": false,
+                                        "widget-data-path": "4bcb88a3-fc5e-44d2-abc6-e2c68670c5bb.records",
+                                        "widget-data-columns": [
+                                            {
+                                                "widget": "select",
+                                                "column-key": "livestock_type",
+                                                "widget-type": "input",
+                                                "widget-label": "livestock_type",
+                                                "widget-readonly": false,
+                                                "widget-required": true,
+                                                "widget-data-path": "livestock_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "LIVESTOCK_TYPE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "head_count",
+                                                "widget-type": "input",
+                                                "widget-label": "head_count",
+                                                "widget-readonly": false,
+                                                "widget-required": true,
+                                                "widget-data-path": "head_count",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "integer",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "water_sources",
+                                                "widget-type": "input",
+                                                "widget-label": "livestock_water_source",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "water_sources",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "WATER_SOURCE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "livestock_system",
+                                                "widget-type": "input",
+                                                "widget-label": "livestock_system",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "livestock_system",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "LIVESTOCK_SYSTEM"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "date",
+                                                "column-key": "collected_date",
+                                                "widget-type": "input",
+                                                "widget-label": "collected_date",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "collected_date",
+                                                "widget-data-format": {
+                                                    "calendar": "gregory",
+                                                    "dateFormat": "DD/MM/YYYY",
+                                                    "dateConstraint": "past-only"
+                                                }
+                                            },
+                                            {
+                                                "widget": "oan-ethiopian-twin",
+                                                "column-key": "collected_date_ec",
+                                                "widget-type": "input",
+                                                "widget-label": "collected_date_ec",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "collected_date_ec",
+                                                "widget-gregorian-field": "collected_date"
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "season",
+                                                "widget-type": "input",
+                                                "widget-label": "season",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "season",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "CROP_SEASON"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "is_diseased",
+                                                "widget-type": "input",
+                                                "widget-label": "is_diseased",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "is_diseased",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-default": false
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "disease_type",
+                                                "widget-type": "input",
+                                                "widget-label": "disease_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "disease_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "LIVESTOCK_DISEASE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "is_diseased",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ],
+                                        "widget-data-add-label": "add_livestock_record",
+                                        "widget-data-operations": {
+                                            "add": true,
+                                            "edit": true,
+                                            "remove": true
+                                        }
+                                    }
+                                ],
+                                "panel-id": "vertical_panel_livestocks",
+                                "panel-column-span": 3,
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "horizontal_panel_livestocks",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_livestock",
+                "section-title": "farmer_livestocks",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "TABLE",
+            "register_relation": "DESCENDANT"
+        }
+    }
+]

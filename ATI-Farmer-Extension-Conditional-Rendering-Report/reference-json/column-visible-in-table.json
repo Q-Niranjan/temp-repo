@@ -1,0 +1,233 @@
+{
+  "note": "column-visible-in-table controls table column display only. These are NOT counted in conditional rendering reports.",
+  "counted_in_reports": {
+    "pattern": "widget-data-options.actions[] with action + condition",
+    "example": {
+      "widget": "select",
+      "column-key": "relationship_to_the_head",
+      "widget-data-options": {
+        "actions": [
+          {
+            "action": "show",
+            "condition": {
+              "field": "is_head",
+              "value": false,
+              "operator": "equals"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "excluded_from_reports": {
+    "pattern": "column-visible-in-table on table column widgets",
+    "example_hidden_column": {
+      "widget": "text",
+      "column-key": "first_name_local",
+      "widget-label": "first_name_local",
+      "widget-data-path": "first_name_local",
+      "column-visible-in-table": false
+    },
+    "example_visible_column": {
+      "widget": "text",
+      "column-key": "odk_member_id",
+      "column-visible-in-table": true
+    }
+  },
+  "totals": {
+    "entries": 24,
+    "false": 21,
+    "true": 3
+  },
+  "by_file": {
+    "household-tab.json": {
+      "count": 8,
+      "hidden_in_table": 7,
+      "visible_in_table": 1,
+      "columns": [
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_local",
+          "widget-label": "first_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "middle_name_local",
+          "widget-label": "fathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "last_name_local",
+          "widget-label": "grandfathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_amharic",
+          "widget-label": "first_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "father_name_amharic",
+          "widget-label": "father_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "grandfather_name_amharic",
+          "widget-label": "grandfather_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "estimated_age",
+          "widget-label": "estimated_age",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "odk_member_id",
+          "widget-label": "ids_member_odk_ack_id",
+          "column-visible-in-table": true,
+          "also_has_action_conditions": true
+        }
+      ]
+    },
+    "total-farmer-intake-sections.json": {
+      "count": 8,
+      "hidden_in_table": 7,
+      "visible_in_table": 1,
+      "columns": [
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_local",
+          "widget-label": "first_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "middle_name_local",
+          "widget-label": "fathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "last_name_local",
+          "widget-label": "grandfathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_amharic",
+          "widget-label": "first_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "father_name_amharic",
+          "widget-label": "father_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "grandfather_name_amharic",
+          "widget-label": "grandfather_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "estimated_age",
+          "widget-label": "estimated_age",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "odk_member_id",
+          "widget-label": "ids_member_odk_ack_id",
+          "column-visible-in-table": true,
+          "also_has_action_conditions": true
+        }
+      ]
+    },
+    "total-household-intake.json": {
+      "count": 8,
+      "hidden_in_table": 7,
+      "visible_in_table": 1,
+      "columns": [
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_local",
+          "widget-label": "first_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "middle_name_local",
+          "widget-label": "fathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "last_name_local",
+          "widget-label": "grandfathers_name_local",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "first_name_amharic",
+          "widget-label": "first_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "father_name_amharic",
+          "widget-label": "father_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "grandfather_name_amharic",
+          "widget-label": "grandfather_name_amharic",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "estimated_age",
+          "widget-label": "estimated_age",
+          "column-visible-in-table": false,
+          "also_has_action_conditions": false
+        },
+        {
+          "section_id": "household_household_household_member_section_02",
+          "column-key": "odk_member_id",
+          "widget-label": "ids_member_odk_ack_id",
+          "column-visible-in-table": true,
+          "also_has_action_conditions": true
+        }
+      ]
+    }
+  }
+}

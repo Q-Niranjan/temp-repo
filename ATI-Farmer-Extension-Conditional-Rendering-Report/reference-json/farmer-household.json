@@ -1,0 +1,171 @@
+[
+    {
+        "tab_section_id": "farmer_household_link_tab__farmer_household_lookup",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_household_link_tab",
+        "section_id": "farmer_household_lookup",
+        "section_order": 1,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_household_lookup",
+            "section_register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_household_lookup",
+            "section_description": "Link farmer to household register",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": false,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "radio",
+                                        "widget-id": "is_household_head",
+                                        "widget-type": "input",
+                                        "widget-label": "is_household_head",
+                                        "widget-readonly": false,
+                                        "widget-required": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.is_household_head",
+                                        "widget-data-format": {
+                                            "layout": "horizontal"
+                                        },
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "YES",
+                                                    "value": true
+                                                },
+                                                {
+                                                    "label": "NO",
+                                                    "value": false
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "radio",
+                                        "widget-id": "is_psnp_user",
+                                        "widget-type": "input",
+                                        "widget-label": "is_psnp_user",
+                                        "widget-readonly": false,
+                                        "widget-required": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.is_psnp_user",
+                                        "widget-data-format": {
+                                            "layout": "horizontal"
+                                        },
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "YES",
+                                                    "value": true
+                                                },
+                                                {
+                                                    "label": "NO",
+                                                    "value": false
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "relationship_to_head",
+                                        "widget-type": "input",
+                                        "widget-label": "relationship_with_household_head",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.relationship_to_head",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "attribute_id": "RELATIONSHIP_TO_HEAD"
+                                            },
+                                            "service": "attributes",
+                                            "endpoint": "values",
+                                            "labelKey": "value_display",
+                                            "valueKey": "value_code"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.is_household_head",
+                                                        "value": false,
+                                                        "operator": "equals"
+                                                    }
+                                                },
+                                                {
+                                                    "action": "require",
+                                                    "condition": {
+                                                        "field": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.link_internal_record_id",
+                                                        "operator": "notEmpty"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "register-lookup",
+                                        "widget-id": "household_lookup",
+                                        "widget-type": "input",
+                                        "widget-label": "household",
+                                        "widget-required": false,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.link_internal_record_id",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "register_id": "9055ab43-c85d-4833-bd00-ca657bb72644"
+                                            },
+                                            "service": "register",
+                                            "endpoint": "records"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.is_household_head",
+                                                        "value": false,
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        },
+                                        "widget-data-helptext": "household_lookup_helptext",
+                                        "widget-lookup-config": {
+                                            "page_size": 10,
+                                            "action_label": "click_to_search_household",
+                                            "search_placeholder": "search_by_name_or_id",
+                                            "select_record_label": "select_household"
+                                        }
+                                    }
+                                ],
+                                "panel-id": "household_lookup_inside_panel",
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "household_lookup_outside_panel",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_household_lookup",
+                "section-title": "farmer_household_lookup",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "REGISTER",
+            "register_relation": "SELF"
+        }
+    }
+]

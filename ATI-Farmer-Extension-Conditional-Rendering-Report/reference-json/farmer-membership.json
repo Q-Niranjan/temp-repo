@@ -1,0 +1,301 @@
+[
+    {
+        "tab_section_id": "farmer_membership_tab__farmer_membership",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_membership_tab",
+        "section_id": "farmer_membership",
+        "section_order": 10,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_membership",
+            "section_register_id": "495f251c-83a5-4025-a307-1925712c9d0b",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_membership",
+            "section_description": "membership_details",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": false,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "is_primary_cooperative_member",
+                                        "widget-type": "input",
+                                        "widget-label": "is_primary_cooperative_member",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.is_primary_cooperative_member",
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "YES",
+                                                    "value": true
+                                                },
+                                                {
+                                                    "label": "NO",
+                                                    "value": false
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "primary_cooperative_name",
+                                        "widget-type": "input",
+                                        "widget-label": "primary_cooperative_name",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.primary_cooperative_name",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "page_size": 20000,
+                                                "attribute_id": "PRIMARY_COOPERATIVE"
+                                            },
+                                            "service": "attributes",
+                                            "endpoint": "values",
+                                            "labelKey": "value_display",
+                                            "valueKey": "value_code"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.is_primary_cooperative_member",
+                                                        "value": true,
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "text",
+                                        "widget-id": "other_primary_cooperative",
+                                        "widget-type": "input",
+                                        "widget-label": "other_primary_cooperative",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.other_primary_cooperative",
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.primary_cooperative_name",
+                                                        "value": "Other PC",
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        },
+                                        "widget-data-validation": {
+                                            "maxLength": 100
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_membership_col_1",
+                                "panel-orientation": "vertical"
+                            },
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "is_cooperative_union_member",
+                                        "widget-type": "input",
+                                        "widget-label": "is_cooperative_union_member",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.is_cooperative_union_member",
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "YES",
+                                                    "value": true
+                                                },
+                                                {
+                                                    "label": "NO",
+                                                    "value": false
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "cooperative_union_name",
+                                        "widget-type": "input",
+                                        "widget-label": "cooperative_union_name",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.cooperative_union_name",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "attribute_id": "COOPERATIVE_UNION"
+                                            },
+                                            "service": "attributes",
+                                            "endpoint": "values",
+                                            "labelKey": "value_display",
+                                            "valueKey": "value_code"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.is_cooperative_union_member",
+                                                        "value": true,
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "text",
+                                        "widget-id": "other_coop_union",
+                                        "widget-type": "input",
+                                        "widget-label": "other_coop_union",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.other_coop_union",
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.cooperative_union_name",
+                                                        "value": "Other CU",
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        },
+                                        "widget-data-validation": {
+                                            "maxLength": 100
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_membership_col_2",
+                                "panel-orientation": "vertical"
+                            },
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "is_farmer_cluster_member",
+                                        "widget-type": "input",
+                                        "widget-label": "is_farmer_cluster_member",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.is_farmer_cluster_member",
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "YES",
+                                                    "value": true
+                                                },
+                                                {
+                                                    "label": "NO",
+                                                    "value": false
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "primary_commodity",
+                                        "widget-type": "input",
+                                        "widget-label": "primary_commodity",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.primary_commodity",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "attribute_id": "CROP_COMMODITY"
+                                            },
+                                            "service": "attributes",
+                                            "endpoint": "values",
+                                            "labelKey": "value_display",
+                                            "valueKey": "value_code"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.is_farmer_cluster_member",
+                                                        "value": true,
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "farmer_cluster_role",
+                                        "widget-type": "input",
+                                        "widget-label": "farmer_cluster_role",
+                                        "widget-readonly": false,
+                                        "widget-required": false,
+                                        "widget-data-path": "495f251c-83a5-4025-a307-1925712c9d0b.farmer_cluster_role",
+                                        "widget-data-source": {
+                                            "type": "api",
+                                            "method": "POST",
+                                            "params": {
+                                                "attribute_id": "FARMER_CLUSTER_ROLE"
+                                            },
+                                            "service": "attributes",
+                                            "endpoint": "values",
+                                            "labelKey": "value_display",
+                                            "valueKey": "value_code"
+                                        },
+                                        "widget-data-options": {
+                                            "actions": [
+                                                {
+                                                    "action": "show",
+                                                    "condition": {
+                                                        "field": "495f251c-83a5-4025-a307-1925712c9d0b.is_farmer_cluster_member",
+                                                        "value": true,
+                                                        "operator": "equals"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_membership_col_3",
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "farmer_membership_row",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_membership",
+                "section-title": "farmer_memberships",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "TABLE",
+            "register_relation": "DESCENDANT"
+        }
+    }
+]

@@ -1,0 +1,556 @@
+[
+    {
+        "tab_section_id": "farmer_land_tab__farmer_land_summary",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_land_tab",
+        "section_id": "farmer_land_summary",
+        "section_order": 5,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_land_summary",
+            "section_register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_land_summary",
+            "section_description": "Farmer land totals",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": false,
+            "section_weightage": 0,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "number",
+                                        "widget-id": "total_land_area",
+                                        "widget-type": "input",
+                                        "widget-label": "total_land_area",
+                                        "widget-readonly": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.total_land_area",
+                                        "widget-data-format": {
+                                            "textAlign": "left",
+                                            "numericType": "decimal",
+                                            "decimalPlaces": 6,
+                                            "decimalSeparator": ".",
+                                            "thousandSeparator": ","
+                                        }
+                                    },
+                                    {
+                                        "widget": "select",
+                                        "widget-id": "land_ownership",
+                                        "widget-type": "input",
+                                        "widget-label": "land_ownership",
+                                        "widget-readonly": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.land_ownership",
+                                        "widget-data-source": {
+                                            "type": "static",
+                                            "options": [
+                                                {
+                                                    "label": "Owner",
+                                                    "value": "owner"
+                                                },
+                                                {
+                                                    "label": "Tenant",
+                                                    "value": "tenant"
+                                                },
+                                                {
+                                                    "label": "Owned and rented",
+                                                    "value": "hybrid"
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_land_summary_col_1",
+                                "panel-orientation": "vertical"
+                            },
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "number",
+                                        "widget-id": "total_land_owned_area",
+                                        "widget-type": "input",
+                                        "widget-label": "total_land_owned_area",
+                                        "widget-readonly": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.total_land_owned_area",
+                                        "widget-data-format": {
+                                            "textAlign": "left",
+                                            "numericType": "decimal",
+                                            "decimalPlaces": 6,
+                                            "decimalSeparator": ".",
+                                            "thousandSeparator": ","
+                                        }
+                                    },
+                                    {
+                                        "widget": "number",
+                                        "widget-id": "total_land_rent_area",
+                                        "widget-type": "input",
+                                        "widget-label": "total_land_rent_area",
+                                        "widget-readonly": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.total_land_rent_area",
+                                        "widget-data-format": {
+                                            "textAlign": "left",
+                                            "numericType": "decimal",
+                                            "decimalPlaces": 6,
+                                            "decimalSeparator": ".",
+                                            "thousandSeparator": ","
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_land_summary_col_2",
+                                "panel-orientation": "vertical"
+                            },
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "number",
+                                        "widget-id": "total_land_crop_sharing_area",
+                                        "widget-type": "input",
+                                        "widget-label": "total_land_crop_sharing_area",
+                                        "widget-readonly": true,
+                                        "widget-data-path": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd.total_land_crop_sharing_area",
+                                        "widget-data-format": {
+                                            "textAlign": "left",
+                                            "numericType": "decimal",
+                                            "decimalPlaces": 6,
+                                            "decimalSeparator": ".",
+                                            "thousandSeparator": ","
+                                        }
+                                    }
+                                ],
+                                "panel-id": "farmer_land_summary_col_3",
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "farmer_land_summary_row",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_land_summary",
+                "section-title": "land_summary",
+                "section-editable": false
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "REGISTER",
+            "register_relation": "SELF"
+        }
+    },
+    {
+        "tab_section_id": "farmer_land_tab__farmer_lands",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_land_tab",
+        "section_id": "farmer_lands",
+        "section_order": 10,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_lands",
+            "section_register_id": "493153d5-07ef-4743-8efd-07f4099772b9",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_lands",
+            "section_description": "land_details",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": true,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "dialog-table",
+                                        "widget-id": "lands_table",
+                                        "widget-type": "dialog-table",
+                                        "widget-label": "lands",
+                                        "widget-readonly": false,
+                                        "widget-data-path": "493153d5-07ef-4743-8efd-07f4099772b9.records",
+                                        "widget-data-columns": [
+                                            {
+                                                "widget": "select",
+                                                "column-key": "land_ownership_type",
+                                                "widget-type": "input",
+                                                "widget-label": "land_ownership_type",
+                                                "widget-readonly": false,
+                                                "widget-required": true,
+                                                "widget-data-path": "land_ownership_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "LAND_OWNERSHIP_TYPE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "parent-lookup",
+                                                "column-key": "land_kebele",
+                                                "widget-type": "input",
+                                                "widget-label": "land_kebele",
+                                                "oan-geo-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "service": "master-data",
+                                                    "levelsEndpoint": "get-all-g2p-geo-levels",
+                                                    "valuesEndpoint": "geo-level-values"
+                                                },
+                                                "widget-variant": "oan-land-kebele",
+                                                "widget-readonly": false,
+                                                "widget-required": false,
+                                                "widget-data-path": "land_kebele",
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "require",
+                                                            "condition": {
+                                                                "field": "other_land_kebele",
+                                                                "operator": "empty"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "maxLength": 100
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "other_land_kebele",
+                                                "widget-type": "input",
+                                                "widget-label": "other_land_kebele",
+                                                "widget-readonly": false,
+                                                "widget-required": false,
+                                                "widget-data-path": "other_land_kebele",
+                                                "widget-data-validation": {
+                                                    "maxLength": 100
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "land_id",
+                                                "widget-type": "input",
+                                                "widget-label": "land_id",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "land_id",
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "require",
+                                                            "condition": {
+                                                                "field": "land_ownership_type",
+                                                                "value": "owner",
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "maxLength": 50
+                                                }
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "land_size",
+                                                "widget-type": "input",
+                                                "widget-label": "land_size",
+                                                "widget-readonly": false,
+                                                "widget-required": false,
+                                                "widget-data-path": "land_size",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "allowSigned": false,
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 6,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "require",
+                                                            "condition": {
+                                                                "field": "land_ownership_type",
+                                                                "value": "owner",
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-validation": {
+                                                    "min": 0.01,
+                                                    "minMessage": "land_size_positive"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "unit",
+                                                "widget-type": "input",
+                                                "widget-label": "land_size_unit",
+                                                "widget-readonly": true,
+                                                "widget-required": true,
+                                                "widget-data-path": "unit",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "LAND_SIZE_UNIT"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                },
+                                                "widget-data-default": "HECTARE"
+                                            },
+                                            {
+                                                "widget": "number",
+                                                "column-key": "area_in_hectare",
+                                                "widget-type": "input",
+                                                "widget-label": "area_in_hectare",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "area_in_hectare",
+                                                "widget-data-format": {
+                                                    "textAlign": "left",
+                                                    "numericType": "decimal",
+                                                    "decimalPlaces": 6,
+                                                    "decimalSeparator": ".",
+                                                    "thousandSeparator": ","
+                                                }
+                                            },
+                                            {
+                                                "widget": "parent-lookup",
+                                                "column-key": "certificate_storage_id",
+                                                "widget-type": "input",
+                                                "widget-label": "land_certificate",
+                                                "widget-variant": "oan-land-certificate",
+                                                "widget-readonly": false,
+                                                "oan-file-options": {
+                                                    "accept": ".pdf,.jpg,.jpeg,.png",
+                                                    "maxSize": 2097152
+                                                },
+                                                "widget-data-path": "certificate_storage_id",
+                                                "widget-data-options": {
+                                                    "accept": ".pdf,.jpg,.jpeg,.png",
+                                                    "actions": [
+                                                        {
+                                                            "action": "require",
+                                                            "condition": {
+                                                                "field": "land_ownership_type",
+                                                                "value": "n",
+                                                                "operator": "contains"
+                                                            }
+                                                        }
+                                                    ],
+                                                    "maxSize": 2097152
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "soil_fertility",
+                                                "widget-type": "input",
+                                                "widget-label": "soil_fertility",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "soil_fertility",
+                                                "widget-data-validation": {
+                                                    "maxLength": 255
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "current_land_use",
+                                                "widget-type": "input",
+                                                "widget-label": "current_land_use",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "current_land_use",
+                                                "widget-data-validation": {
+                                                    "maxLength": 255
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "farming_type",
+                                                "widget-type": "input",
+                                                "widget-label": "farming_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "farming_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "FARMING_TYPE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "date",
+                                                "column-key": "year_of_acquisition",
+                                                "widget-type": "input",
+                                                "widget-label": "year_of_acquisition",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "year_of_acquisition",
+                                                "widget-data-format": {
+                                                    "calendar": "gregory",
+                                                    "dateFormat": "DD/MM/YYYY",
+                                                    "inputMethod": "picker",
+                                                    "dateConstraint": "past-only"
+                                                },
+                                                "widget-data-placeholder": "dd_mm_yyyy"
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "means_of_acquisition",
+                                                "widget-type": "input",
+                                                "widget-label": "means_of_acquisition",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "means_of_acquisition",
+                                                "widget-data-validation": {
+                                                    "maxLength": 255
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "remark",
+                                                "widget-type": "input",
+                                                "widget-label": "remark",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "remark",
+                                                "widget-data-validation": {
+                                                    "maxLength": 500
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "nrlais_status",
+                                                "widget-type": "input",
+                                                "widget-label": "nrlais_status",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "nrlais_status"
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "nrlais_checked_at",
+                                                "widget-type": "input",
+                                                "widget-label": "nrlais_checked_at",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "nrlais_checked_at"
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "nrlais_response",
+                                                "widget-type": "input",
+                                                "widget-label": "nrlais_response",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "nrlais_response"
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "is_orphan",
+                                                "widget-type": "input",
+                                                "widget-label": "is_orphan",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "is_orphan",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "certificate_provided",
+                                                "widget-type": "input",
+                                                "widget-label": "certificate_provided",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "certificate_provided",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "text",
+                                                "column-key": "shape_type",
+                                                "widget-type": "input",
+                                                "widget-label": "shape_type",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "shape_type"
+                                            },
+                                            {
+                                                "widget": "parent-lookup",
+                                                "column-key": "shape_coordinates_json",
+                                                "widget-type": "input",
+                                                "widget-label": "shape_coordinates_json",
+                                                "widget-variant": "oan-parcel-shape",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "shape_coordinates_json"
+                                            },
+                                            {
+                                                "widget": "parent-lookup",
+                                                "column-key": "internal_record_id",
+                                                "widget-type": "input",
+                                                "widget-label": "land_actions",
+                                                "widget-variant": "oan-land-actions",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "internal_record_id"
+                                            }
+                                        ],
+                                        "widget-data-add-label": "add_farm",
+                                        "widget-data-operations": {
+                                            "add": true,
+                                            "edit": true,
+                                            "remove": true
+                                        }
+                                    }
+                                ],
+                                "panel-id": "vertical_panel_lands",
+                                "panel-column-span": 3,
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "horizontal_panel_lands",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_lands",
+                "section-title": "farmer_lands",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "TABLE",
+            "register_relation": "DESCENDANT"
+        }
+    }
+]

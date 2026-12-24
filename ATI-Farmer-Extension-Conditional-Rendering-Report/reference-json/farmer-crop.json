@@ -1,0 +1,198 @@
+[
+    {
+        "tab_section_id": "farmer_crop_tab__farmer_crops",
+        "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+        "tab_id": "farmer_crop_tab",
+        "section_id": "farmer_crops",
+        "section_order": 10,
+        "section_data": {
+            "register_id": "a1a4d25a-1cd4-4356-abac-985a0b3c6bcd",
+            "section_id": "farmer_crops",
+            "section_register_id": "5fa096f8-ffdc-4b0a-ab16-9ca386c23310",
+            "is_core_section": false,
+            "section_mnemonic": "farmer_crops",
+            "section_description": "crop_details",
+            "documents_required": false,
+            "no_of_verifications_required": 0,
+            "is_list": true,
+            "section_weightage": 10,
+            "section_ui_schema": {
+                "panels": [
+                    {
+                        "panels": [
+                            {
+                                "widgets": [
+                                    {
+                                        "widget": "dialog-table",
+                                        "widget-id": "crops_table",
+                                        "widget-type": "dialog-table",
+                                        "widget-label": "crops",
+                                        "widget-readonly": false,
+                                        "widget-data-path": "5fa096f8-ffdc-4b0a-ab16-9ca386c23310.records",
+                                        "widget-data-columns": [
+                                            {
+                                                "widget": "select",
+                                                "column-key": "commodity",
+                                                "widget-type": "input",
+                                                "widget-label": "commodity",
+                                                "widget-readonly": false,
+                                                "widget-required": true,
+                                                "widget-data-path": "commodity",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "CROP_COMMODITY"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "date",
+                                                "column-key": "planted_date",
+                                                "widget-type": "input",
+                                                "widget-label": "planted_date",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "planted_date",
+                                                "widget-data-format": {
+                                                    "calendar": "gregory",
+                                                    "dateFormat": "DD/MM/YYYY",
+                                                    "inputMethod": "picker",
+                                                    "dateConstraint": "past-only"
+                                                },
+                                                "widget-data-placeholder": "dd_mm_yyyy"
+                                            },
+                                            {
+                                                "widget": "oan-ethiopian-twin",
+                                                "column-key": "planted_date_ec",
+                                                "widget-type": "input",
+                                                "widget-label": "planted_date_ec",
+                                                "widget-readonly": true,
+                                                "widget-data-path": "planted_date_ec",
+                                                "widget-gregorian-field": "planted_date"
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "season",
+                                                "widget-type": "input",
+                                                "widget-label": "season",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "season",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "CROP_SEASON"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            },
+                                            {
+                                                "widget": "select",
+                                                "column-key": "is_diseased",
+                                                "widget-type": "input",
+                                                "widget-label": "is_diseased",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "is_diseased",
+                                                "widget-data-source": {
+                                                    "type": "static",
+                                                    "options": [
+                                                        {
+                                                            "label": "YES",
+                                                            "value": true
+                                                        },
+                                                        {
+                                                            "label": "NO",
+                                                            "value": false
+                                                        }
+                                                    ]
+                                                },
+                                                "widget-data-default": false
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "disease_type",
+                                                "widget-type": "input",
+                                                "widget-label": "disease_type",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "disease_type",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "INFESTATION_AGENT"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                },
+                                                "widget-data-options": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "show",
+                                                            "condition": {
+                                                                "field": "is_diseased",
+                                                                "value": true,
+                                                                "operator": "equals"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "widget": "multi-select",
+                                                "column-key": "water_sources",
+                                                "widget-type": "input",
+                                                "widget-label": "water_source",
+                                                "widget-readonly": false,
+                                                "widget-data-path": "water_sources",
+                                                "widget-data-source": {
+                                                    "type": "api",
+                                                    "method": "POST",
+                                                    "params": {
+                                                        "attribute_id": "WATER_SOURCE"
+                                                    },
+                                                    "service": "attributes",
+                                                    "endpoint": "values",
+                                                    "labelKey": "value_display",
+                                                    "valueKey": "value_code"
+                                                }
+                                            }
+                                        ],
+                                        "widget-data-add-label": "add_crop",
+                                        "widget-data-operations": {
+                                            "add": true,
+                                            "edit": true,
+                                            "remove": true
+                                        }
+                                    }
+                                ],
+                                "panel-id": "vertical_panel_crops",
+                                "panel-column-span": 3,
+                                "panel-orientation": "vertical"
+                            }
+                        ],
+                        "panel-id": "horizontal_panel_crops",
+                        "panel-orientation": "horizontal"
+                    }
+                ],
+                "section-id": "farmer_crops",
+                "section-title": "farmer_crops",
+                "section-editable": true
+            },
+            "cr_auto_approve_for_bene_portal": false,
+            "cr_auto_approve_for_agent_portal": false,
+            "cr_auto_approve_for_staff_portal": false,
+            "cr_auto_approve_for_partner": false,
+            "register_purpose": "TABLE",
+            "register_relation": "DESCENDANT"
+        }
+    }
+]
